@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBD14E0-CDFA-4EBA-ACA8-74B742B511B0}|ModuloClientesHotel\\ModuloClientesHotel.csproj|C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\moduloclienteshotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBD14E0-CDFA-4EBA-ACA8-74B742B511B0}|ModuloClientesHotel\\ModuloClientesHotel.csproj|solutionrelative:moduloclienteshotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBD14E0-CDFA-4EBA-ACA8-74B742B511B0}|ModuloClientesHotel\\ModuloClientesHotel.csproj|c:\\users\\dani9\\onedrive\\desktop\\moduloclienteshotel\\moduloclienteshotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DBD14E0-CDFA-4EBA-ACA8-74B742B511B0}|ModuloClientesHotel\\ModuloClientesHotel.csproj|solutionrelative:moduloclienteshotel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\ModuloClientesHotel\\Form1.cs",
+              "RelativeDocumentMoniker": "ModuloClientesHotel\\Form1.cs",
+              "ToolTip": "C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\ModuloClientesHotel\\Form1.cs",
+              "RelativeToolTip": "ModuloClientesHotel\\Form1.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowH0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:31:18.802Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\ModuloClientesHotel\\Form1.cs",
+              "RelativeDocumentMoniker": "ModuloClientesHotel\\Form1.cs",
+              "ToolTip": "C:\\Users\\dani9\\OneDrive\\Desktop\\ModuloClientesHotel\\ModuloClientesHotel\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ModuloClientesHotel\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:20:23.067Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
